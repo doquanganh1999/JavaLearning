@@ -1,12 +1,12 @@
 package com.learnning;
 
-public class Spare extends Shape{
+public class Square extends Shape{
     private double sideLength;
     
-    public Spare() {
+    public Square() {
     }
 
-    public Spare(double sideLength) {
+    public Square(double sideLength) {
         this.sideLength = sideLength;
     }
 
