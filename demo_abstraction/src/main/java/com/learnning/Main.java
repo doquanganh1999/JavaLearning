@@ -13,15 +13,5 @@ public class Main {
             System.out.printf("Chu vi hinh tron circleList["+i+"]: %.2f%n",circleList.get(i).perimeter());
             System.out.printf("Dien tich hinh tron circleList["+i+"] %.2f%n",circleList.get(i).area());
         }
-
-        // ArrayList<Shape> shapes = new ArrayList<>();
-        // shapes.add(new Circle(2));
-        // shapes.add(new Square(5));
-        // shapes.add(new Rectangle(5, 2));
-        // for (Shape shape : shapes) {
-        //     System.out.println("Hinh thu "+shapes.indexOf(shape));
-        //     System.out.printf("Chu vi: %.2f%n",shape.perimeter());
-        //     System.out.printf("Dien tich: %.2f%n",shape.area());
-        // }
     }
 }
