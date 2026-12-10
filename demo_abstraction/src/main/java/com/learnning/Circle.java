@@ -15,5 +15,9 @@ public class Circle extends Shape{
     public double perimeter() {
         return 2 * Math.PI * radius;
     }
+    @Override
+    public String type() {
+        return "Hinh tron";
+    }
     
 }

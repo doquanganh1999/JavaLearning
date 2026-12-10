@@ -19,4 +19,9 @@ public class Square extends Shape{
     public double perimeter() {
         return 4 * sideLength;
     }
+
+    @Override
+    public String type() {
+        return "Hinh vuong";
+    }
 }

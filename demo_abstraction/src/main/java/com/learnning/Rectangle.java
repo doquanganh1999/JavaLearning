@@ -19,4 +19,9 @@ public class Rectangle extends Shape{
         return 2 * (length + width);
     }
 
+    @Override
+    public String type() {
+        return "Hinh chu nhat";
+    }
+
 }
