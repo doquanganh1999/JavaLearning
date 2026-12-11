@@ -10,7 +10,6 @@ public class Main {
         shapes.add(new Square(5));
         shapes.add(new Rectangle(5, 2));
         for (Shape shape : shapes) {
-            System.out.println(shape.type());
             System.out.printf("Chu vi: %.2f%n",shape.perimeter());
             System.out.printf("Dien tich: %.2f%n",shape.area());
         }
